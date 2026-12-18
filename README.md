@@ -10,4 +10,5 @@
 
 실행영상 링크: https://youtu.be/1qtICc5XPiU
 
-기술문서 : [미니프로젝트 기술문서.pdf](https://github.com/user-attachments/files/29506636/default.pdf)
+기술문서 : [DirectX_12_미니_프로젝트.pdf](https://github.com/user-attachments/files/36526516/DirectX_12_._.pdf)
+
